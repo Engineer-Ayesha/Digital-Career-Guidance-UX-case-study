@@ -10,7 +10,7 @@ The platform helps users:
 - 🗺️ Create a personalized learning roadmap
 - 📈 Track progress toward their career goals
 
-  **Live Demo:** 
+  **Live Demo:** https://digital-career-guidance-ux-case-stu.vercel.app/
 
 ## 🔍 UX Research
 To understand the challenges, needs, and expectations of fresh graduates, several research methods were used.
