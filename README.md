@@ -145,12 +145,13 @@ The project includes:
 - ⚛️ **React**
 - 🎨 **CSS**
 
-👩‍💻 Designed & Developed By
+👩‍💻 **Designed & Developed By**
+
 Ayesha Khalid
-🎓 Computer Engineering Student
-🎨 UX Designer
-💻 Frontend Developer
-🌟 Project Goal
+
+🌟 **Project Goal**
+
 The goal of this project is to create a simple, accessible, and personalized career guidance experience that helps fresh graduates move from career confusion → career discovery → skill development → professional growth.
+
 
 ⭐ Thank you for exploring this UX case study!
